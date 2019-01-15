@@ -12,9 +12,12 @@ One of my goals is to write cross-platform code, so I will use the [SDL](https:/
 
 ## Further ideas
 
-* Several light sources
+* Light sources
 * Reflection
 * Refraction
+* Materials
+* Gamma correct rendering
+* Multi-spectral rendering
 * Multi-threading
 * GPU implementation
 * Global illumination
