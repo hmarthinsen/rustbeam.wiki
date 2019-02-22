@@ -21,3 +21,4 @@ One of my goals is to write cross-platform code, so I will use the [SDL](https:/
 * Multi-threading
 * GPU implementation
 * Global illumination
+* Use interval (or affine) arithmetics and for finding ray intersections
